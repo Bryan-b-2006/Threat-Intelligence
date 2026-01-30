@@ -123,7 +123,7 @@ st.title("Cyfer Trace - Threat Intelligence Extractor")
 
 # Sidebar: Extraction Options
 with st.sidebar:
-    st.image("static/logo.webp", width=150)
+    st.image("static/Cyfer Trace - 2.png", width=150)
     st.markdown("<h2 style='color: #00bcd4;'>⚙️ Extraction Options</h2>", unsafe_allow_html=True)
     extract_all = st.checkbox("Extract All", value=True, help="Extract all available threat intelligence data.")
     extract_iocs = st.checkbox("Extract IoCs", value=False, help="Extract Indicators of Compromise (IoCs).")
